@@ -1,0 +1,9 @@
+*.gem
+*.rbc
+.bundle/
+Gemfile.lock
+pkg/
+tmp/
+.yardoc/
+doc/
+.DS_Store

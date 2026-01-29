@@ -1,0 +1,15 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require "merbmaid"
+
+use_ascii = ARGV.delete("--ascii") ? true : false
+file = ARGV[0]
+
+text = if file && file != "-"
+  File.read(file)
+else
+  $stdin.read
+end
+
+puts Merbmaid.render(text, use_ascii: use_ascii)
